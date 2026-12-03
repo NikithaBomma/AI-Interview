@@ -1,0 +1,31 @@
+# PyProctor AI
+
+AI-proctored technical interview platform.
+
+- **Backend:** Node.js + Express + Prisma (SQLite)
+- **Frontend:** Next.js + TypeScript
+- **Face verification:** Python + OpenCV + face_recognition
+
+## Quick start for students
+
+See **[STUDENT_SETUP.md](./STUDENT_SETUP.md)** for the complete, step-by-step installation and run guide.
+
+## What's inside
+
+```
+backend/          API server, database models, scoring, email
+frontend/         Organizer dashboard + candidate interview pages
+face-test-python/ Python helper for face comparison
+```
+
+## Common issues covered in the guide
+
+- Server error / question not loading
+- Interview submitted without asking questions
+- Face verification failing
+- Camera/microphone permission problems
+- Email not sending
+
+---
+
+> **Security note:** The `.env` file has been reset to placeholder values. Never distribute a `.env` file that contains real passwords or secrets. Each student must fill in their own credentials.
